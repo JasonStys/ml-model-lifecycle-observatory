@@ -24,7 +24,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
   "hatchling>=1.27,<2",
-  "httpx>=0.28,<0.29",
+  "httpx>=0.28,<0.30",
   "hypothesis>=6.140,<7",
   "mypy>=1.18,<3",
   "pip-audit>=2.10,<3",
